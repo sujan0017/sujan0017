@@ -1,16 +1,27 @@
-## Hi there 👋
+## Hey there 👋
 
-<!--
-**sujan0017/sujan0017** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm Sujan B.K., a frontend developer based in Bahrain.
 
-Here are some ideas to get you started:
+I mostly work on frontend stuff — React, Redux Toolkit, JavaScript, Tailwind, and Bootstrap.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I also use Figma for UI design — I care about how things look just as much as how they work.
+
+This is a fresh profile where I'll be uploading projects I'm currently building. Everything here is built from scratch.
+
+---
+
+## Tools & Tech
+
+- React, Redux Toolkit, JavaScript
+- Tailwind CSS, Bootstrap
+- Figma for UI design
+- HTML & CSS
+
+---
+
+## A Bit About Me
+
+- 🎸 I play guitar
+- 🎌 Big anime fan
+- ✈️ I love to travel
+- 💡 I like building things that are clean, simple, and useful
